@@ -1,0 +1,15 @@
+{
+  "paper": "P14 \u2014 Multi-Modal Wearable Stress Detection",
+  "real_data_source": "PhysioNet DRIVEDB v1.0.0",
+  "url": "https://physionet.org/content/drivedb/1.0.0/",
+  "citation": "Healey, J., & Picard, R. (2005). Detecting stress during real-world driving tasks using physiological sensors. IEEE Trans. Intelligent Transportation Systems.",
+  "n_recordings": 0,
+  "features_extracted": [
+    "GSR/EDA",
+    "Respiration",
+    "ECG/HRV",
+    "EMG"
+  ],
+  "stress_metric_per_recording": {},
+  "recording_details": {}
+}
